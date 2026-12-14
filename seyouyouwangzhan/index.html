@@ -1,0 +1,1107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>色釉釉网站进入_釉色艺术设计平台_在线灵感与作品展示</title>
+<meta name="description" content="色釉釉网站进入指南：釉色艺术设计平台，汇集陶瓷釉色灵感、作品展示、工艺解析与创作者社区，一站式进入色彩釉面世界。">
+<meta name="keywords" content="色釉釉网站进入,釉色艺术,陶瓷釉色,设计灵感,作品展示">
+<meta property="og:title" content="色釉釉网站进入_釉色艺术设计平台">
+<meta property="og:description" content="色釉釉网站进入指南：釉色艺术设计平台，汇集陶瓷釉色灵感、作品展示、工艺解析与创作者社区。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --ink:#1d2433;
+    --ink-2:#3a4658;
+    --ink-3:#6b7688;
+    --brand:#0f6f74;
+    --brand-2:#128a8f;
+    --brand-soft:#e2f2f1;
+    --accent:#c9603f;
+    --accent-soft:#fbeae3;
+    --gold:#b78a3c;
+    --bg:#f6f9f9;
+    --card:#ffffff;
+    --line:#dfe8e8;
+    --radius:16px;
+    --shadow:0 8px 28px rgba(18,60,70,.08);
+    --shadow-lg:0 18px 48px rgba(18,60,70,.14);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+
+  .wrap{width:min(1180px,92%);margin:0 auto}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+  /* ---------- Header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:100;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;padding:.7rem 0;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-size:1.32rem;font-weight:800;letter-spacing:.02em;
+    color:var(--ink);
+  }
+  .logo-mark{
+    width:38px;height:38px;border-radius:12px;flex:none;
+    background:conic-gradient(from 200deg,#0f6f74,#128a8f,#7fc8c2,#c9603f,#0f6f74);
+    box-shadow:inset 0 0 0 3px rgba(255,255,255,.55);
+    position:relative;
+  }
+  .logo-mark::after{
+    content:"";position:absolute;inset:11px;border-radius:50%;
+    background:radial-gradient(circle at 35% 30%,#fff,#d8f0ee);
+    opacity:.9;
+  }
+  .logo span small{
+    display:block;font-size:.62rem;font-weight:500;color:var(--ink-3);
+    letter-spacing:.22em;line-height:1;
+  }
+  .nav{display:flex;align-items:center;gap:.35rem}
+  .nav a{
+    padding:.5rem .78rem;border-radius:10px;font-size:.94rem;font-weight:500;
+    color:var(--ink-2);transition:background .2s,color .2s;
+  }
+  .nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+  .nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  .header-cta{
+    display:inline-flex;align-items:center;gap:.4rem;
+    padding:.55rem 1.05rem;border-radius:999px;
+    background:var(--brand);color:#fff;font-size:.9rem;font-weight:600;
+    transition:transform .2s,background .2s;
+  }
+  .header-cta:hover{background:var(--brand-2);transform:translateY(-1px)}
+  .menu-toggle{
+    display:none;width:44px;height:44px;border-radius:10px;
+    align-items:center;justify-content:center;flex-direction:column;gap:5px;
+    border:1px solid var(--line);background:#fff;
+  }
+  .menu-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+  .menu-toggle.active span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .menu-toggle.active span:nth-child(2){opacity:0}
+  .menu-toggle.active span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1100px 480px at 82% -12%,rgba(18,138,143,.18),transparent 60%),
+      radial-gradient(700px 420px at 6% 110%,rgba(201,96,63,.14),transparent 62%),
+      linear-gradient(180deg,#f2fafa 0%,#f6f9f9 100%);
+    padding:4.2rem 0 3.6rem;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.8rem;align-items:center}
+  .hero-tag{
+    display:inline-flex;align-items:center;gap:.45rem;
+    background:#fff;border:1px solid var(--line);color:var(--brand);
+    font-size:.82rem;font-weight:600;padding:.34rem .85rem;border-radius:999px;
+    box-shadow:var(--shadow);
+  }
+  .hero-tag i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:block}
+  .hero h1{
+    font-size:clamp(1.85rem,4.2vw,3.05rem);
+    line-height:1.28;letter-spacing:-.01em;margin:1.1rem 0 .9rem;font-weight:800;
+  }
+  .hero h1 em{
+    font-style:normal;
+    background:linear-gradient(100deg,var(--brand),var(--brand-2) 45%,var(--accent));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero p.lead{font-size:1.02rem;color:var(--ink-2);max-width:34em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+    padding:.78rem 1.5rem;border-radius:12px;font-weight:600;font-size:.95rem;
+    transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  }
+  .btn:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(15,111,116,.28)}
+  .btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:0 14px 30px rgba(15,111,116,.34)}
+  .btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:var(--shadow)}
+  .btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2.2rem}
+  .hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);font-weight:800;line-height:1.2}
+  .hero-stats div span{font-size:.83rem;color:var(--ink-3)}
+  .hero-visual{position:relative}
+  .hero-visual .frame{
+    border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);
+    border:6px solid #fff;transform:rotate(-1.2deg);
+    transition:transform .45s;
+  }
+  .hero-visual .frame:hover{transform:rotate(0) scale(1.012)}
+  .hero-visual .frame img{aspect-ratio:4/3.3;object-fit:cover;width:100%}
+  .hero-chip{
+    position:absolute;background:#fff;border-radius:14px;box-shadow:var(--shadow-lg);
+    padding:.7rem .95rem;font-size:.82rem;font-weight:600;display:flex;align-items:center;gap:.5rem;
+    border:1px solid var(--line);
+  }
+  .hero-chip .dot{width:9px;height:9px;border-radius:50%;flex:none}
+  .chip-1{left:-14px;top:14%;animation:float 5.4s ease-in-out infinite}
+  .chip-2{right:-10px;bottom:12%;animation:float 6.2s ease-in-out infinite reverse}
+  .chip-1 .dot{background:#128a8f}
+  .chip-2 .dot{background:#c9603f}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+
+  /* ---------- Section shell ---------- */
+  section{padding:3.8rem 0}
+  .section-head{max-width:46rem;margin-bottom:2.2rem}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.18em;
+    color:var(--brand);text-transform:uppercase;margin-bottom:.55rem;
+  }
+  .section-head h2{
+    font-size:clamp(1.45rem,3vw,2.05rem);font-weight:800;line-height:1.35;
+    letter-spacing:-.01em;
+  }
+  .section-head p{color:var(--ink-2);margin-top:.7rem;font-size:.97rem}
+
+  /* ---------- About ---------- */
+  .about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:.5rem}
+  .about-card{
+    background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem 1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .about-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cbe4e2}
+  .about-card .ico{
+    width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+    font-size:1.2rem;margin-bottom:.85rem;
+    background:var(--brand-soft);color:var(--brand);
+  }
+  .about-card:nth-child(2) .ico{background:var(--accent-soft);color:var(--accent)}
+  .about-card:nth-child(3) .ico{background:#f5eede;color:var(--gold)}
+  .about-card h3{font-size:1.05rem;font-weight:700;margin-bottom:.4rem}
+  .about-card p{font-size:.9rem;color:var(--ink-2)}
+
+  /* ---------- Works ---------- */
+  .filter-bar{
+    display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;
+    margin-bottom:1.8rem;
+  }
+  .filter-bar .label{font-size:.85rem;color:var(--ink-3);margin-right:.2rem}
+  .chip{
+    padding:.42rem 1rem;border-radius:999px;font-size:.86rem;font-weight:500;
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    transition:all .2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(15,111,116,.24)}
+  .chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  .works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+  .work-card{
+    background:#fff;border-radius:var(--radius);overflow:hidden;
+    border:1px solid var(--line);box-shadow:0 2px 10px rgba(18,60,70,.04);
+    display:flex;flex-direction:column;
+    transition:transform .28s,box-shadow .28s;
+  }
+  .work-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+  .work-thumb{position:relative;overflow:hidden;background:#e7efef}
+  .work-thumb img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .5s}
+  .work-card:hover .work-thumb img{transform:scale(1.06)}
+  .work-badge{
+    position:absolute;left:.8rem;top:.8rem;font-size:.72rem;font-weight:700;
+    background:rgba(255,255,255,.94);color:var(--brand);padding:.24rem .65rem;border-radius:999px;
+    letter-spacing:.04em;
+  }
+  .work-body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1}
+  .work-body h3{font-size:1.03rem;font-weight:700;margin-bottom:.4rem}
+  .work-body p{font-size:.87rem;color:var(--ink-2);flex:1}
+  .work-meta{
+    display:flex;align-items:center;justify-content:space-between;
+    margin-top:1rem;padding-top:.85rem;border-top:1px dashed var(--line);
+    font-size:.79rem;color:var(--ink-3);
+  }
+  .work-actions{display:flex;align-items:center;gap:.4rem}
+  .icon-btn{
+    display:inline-flex;align-items:center;gap:.28rem;
+    padding:.3rem .6rem;border-radius:8px;font-size:.79rem;color:var(--ink-3);
+    transition:background .2s,color .2s;
+    border:1px solid transparent;
+  }
+  .icon-btn:hover{background:var(--bg);color:var(--brand)}
+  .icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  .icon-btn.liked{color:var(--accent);background:var(--accent-soft)}
+  .icon-btn.saved{color:var(--gold);background:#f7f0e1}
+  .works-empty{
+    display:none;text-align:center;padding:3rem 1rem;color:var(--ink-3);
+    background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  }
+
+  /* ---------- Guide ---------- */
+  .guide{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+  .step{
+    position:relative;background:var(--bg);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1.5rem 1.3rem 1.35rem;
+    transition:transform .25s,box-shadow .25s;
+  }
+  .step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .step::before{
+    counter-increment:step;content:"0" counter(step);
+    position:absolute;top:.9rem;right:1.1rem;
+    font-size:1.9rem;font-weight:800;color:#d9e8e7;line-height:1;
+  }
+  .step h3{font-size:1rem;font-weight:700;margin-bottom:.44rem;position:relative;color:var(--brand)}
+  .step p{font-size:.87rem;color:var(--ink-2)}
+  .guide-note{
+    margin-top:1.8rem;display:flex;gap:.9rem;align-items:flex-start;
+    background:var(--brand-soft);border-radius:var(--radius);
+    padding:1.15rem 1.3rem;border-left:4px solid var(--brand);
+  }
+  .guide-note strong{color:var(--brand);white-space:nowrap}
+  .guide-note p{font-size:.9rem;color:var(--ink-2)}
+
+  /* ---------- Insight ---------- */
+  .insight-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:1.6rem}
+  .article-list{display:flex;flex-direction:column;gap:1rem}
+  .article-item{
+    display:flex;gap:1rem;background:#fff;border:1px solid var(--line);
+    border-radius:var(--radius);padding:.9rem;transition:transform .22s,box-shadow .22s;
+  }
+  .article-item:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+  .article-item img{
+    width:112px;height:88px;object-fit:cover;border-radius:10px;flex:none;
+  }
+  .article-item h3{font-size:.97rem;font-weight:700;margin-bottom:.22rem}
+  .article-item p{font-size:.83rem;color:var(--ink-2)}
+  .article-item time{font-size:.75rem;color:var(--ink-3);display:block;margin-top:.32rem}
+  .side-card{
+    background:linear-gradient(160deg,#0f6f74,#0b4f57);color:#eaf7f6;
+    border-radius:var(--radius);padding:1.6rem 1.5rem;box-shadow:var(--shadow-lg);
+  }
+  .side-card h3{font-size:1.1rem;font-weight:700;margin-bottom:.55rem;color:#fff}
+  .side-card p{font-size:.88rem;color:#c7e5e3;margin-bottom:1.1rem}
+  .palette{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.2rem}
+  .swatch{
+    width:42px;height:42px;border-radius:10px;border:2px solid rgba(255,255,255,.35);
+    box-shadow:0 4px 12px rgba(0,0,0,.18);position:relative;
+  }
+  .swatch[data-name]::after{
+    content:attr(data-name);position:absolute;left:50%;top:-1.9rem;transform:translateX(-50%);
+    background:#0b3f46;color:#eaf7f6;font-size:.66rem;padding:.16rem .45rem;border-radius:6px;
+    white-space:nowrap;opacity:0;pointer-events:none;transition:.2s;
+  }
+  .swatch:hover::after{opacity:1}
+  .side-card .mini-list li{
+    font-size:.86rem;padding:.5rem 0;border-bottom:1px dashed rgba(255,255,255,.16);
+    display:flex;justify-content:space-between;gap:.8rem;color:#d4ecea;
+  }
+  .side-card .mini-list li span:last-child{color:#9fd3cf;font-size:.78rem;white-space:nowrap}
+
+  /* ---------- FAQ ---------- */
+  .faq{background:#fff;border-top:1px solid var(--line)}
+  .faq-list{max-width:52rem;margin:0 auto;display:flex;flex-direction:column;gap:.8rem}
+  .faq-item{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg)}
+  .faq-q{
+    width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+    padding:1.05rem 1.25rem;font-size:.98rem;font-weight:600;text-align:left;color:var(--ink);
+    transition:background .2s;
+  }
+  .faq-q:hover{background:#eef6f5}
+  .faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+  .faq-q .plus{
+    width:24px;height:24px;flex:none;border-radius:50%;background:#fff;border:1px solid var(--line);
+    display:grid;place-items:center;font-size:1rem;color:var(--brand);transition:transform .25s,background .25s,color .25s;
+  }
+  .faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--brand);color:#fff;border-color:var(--brand)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .faq-a p{padding:0 1.25rem 1.15rem;font-size:.9rem;color:var(--ink-2)}
+
+  /* ---------- CTA ---------- */
+  .cta{
+    background:
+      radial-gradient(700px 300px at 88% 0%,rgba(201,96,63,.28),transparent 65%),
+      linear-gradient(120deg,#0c4e56,#0f6f74 55%,#128a8f);
+    color:#fff;border-radius:0;
+  }
+  .cta-inner{display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center}
+  .cta h2{font-size:clamp(1.5rem,3.2vw,2.15rem);font-weight:800;line-height:1.35;margin-bottom:.7rem}
+  .cta p{color:#c9e8e6;font-size:.97rem;max-width:36em}
+  .cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+  .cta .btn-primary{background:#fff;color:var(--brand);box-shadow:0 12px 28px rgba(0,0,0,.22)}
+  .cta .btn-primary:hover{background:#eaf7f6;color:var(--brand)}
+  .cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+  .cta .btn-ghost:hover{background:rgba(255,255,255,.12);border-color:#fff;color:#fff}
+  .copy-box{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+    border-radius:var(--radius);padding:1.3rem;
+  }
+  .copy-box p{font-size:.82rem;color:#bfe0de;margin-bottom:.6rem}
+  .copy-field{
+    display:flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.95);
+    border-radius:10px;padding:.4rem .4rem .4rem .8rem;
+  }
+  .copy-field span{
+    flex:1;font-size:.83rem;color:var(--ink-2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+  }
+  .copy-field button{
+    background:var(--brand);color:#fff;font-size:.82rem;font-weight:600;
+    padding:.42rem .85rem;border-radius:8px;transition:background .2s;
+  }
+  .copy-field button:hover{background:var(--brand-2)}
+  .copy-field button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+  /* ---------- Footer ---------- */
+  .site-footer{background:#10262b;color:#b8ccce;padding:3.2rem 0 1.4rem;font-size:.9rem}
+  .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.1fr;gap:2rem}
+  .footer-brand .logo{color:#fff;margin-bottom:.8rem}
+  .footer-brand .logo span small{color:#8fb2b4}
+  .footer-brand p{color:#8fb2b4;font-size:.86rem;max-width:24em}
+  .footer-col h4{color:#fff;font-size:.95rem;font-weight:700;margin-bottom:.85rem}
+  .footer-col li{margin-bottom:.5rem}
+  .footer-col a{color:#a8c3c5;transition:color .2s}
+  .footer-col a:hover{color:#fff}
+  .footer-col a:focus-visible{outline:2px solid #7fc8c2;outline-offset:3px}
+  .footer-bottom{
+    margin-top:2.4rem;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.12);
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;
+    font-size:.8rem;color:#7f9ea1;
+  }
+  .social{display:flex;gap:.55rem;margin-top:.9rem}
+  .social button{
+    width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.08);
+    display:grid;place-items:center;font-size:.85rem;color:#cfe4e5;transition:.2s;
+  }
+  .social button:hover{background:var(--brand-2);color:#fff;transform:translateY(-2px)}
+
+  /* ---------- Toast / Modal ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,24px);
+    background:#10262b;color:#eaf7f6;font-size:.86rem;padding:.72rem 1.3rem;border-radius:999px;
+    box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:300;
+    max-width:90vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(12,35,40,.5);backdrop-filter:blur(3px);
+    display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:400;
+  }
+  .modal-mask.show{display:flex}
+  .modal{
+    background:#fff;border-radius:20px;max-width:420px;width:100%;padding:1.7rem 1.6rem;
+    box-shadow:var(--shadow-lg);position:relative;
+  }
+  .modal h3{font-size:1.12rem;font-weight:800;margin-bottom:.5rem}
+  .modal p{font-size:.9rem;color:var(--ink-2);margin-bottom:1.1rem}
+  .modal input{
+    width:100%;padding:.68rem .85rem;border-radius:10px;border:1px solid var(--line);
+    font-family:inherit;font-size:.9rem;margin-bottom:.9rem;color:var(--ink);
+  }
+  .modal input:focus{outline:2px solid var(--brand);outline-offset:1px}
+  .modal .modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+  .modal-close{
+    position:absolute;top:.8rem;right:.9rem;width:30px;height:30px;border-radius:50%;
+    background:var(--bg);display:grid;place-items:center;color:var(--ink-3);font-size:1rem;
+  }
+  .modal-close:hover{background:#e8efef;color:var(--ink)}
+
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.2rem;z-index:200;
+    width:44px;height:44px;border-radius:12px;background:#fff;color:var(--brand);
+    border:1px solid var(--line);box-shadow:var(--shadow);
+    display:grid;place-items:center;font-size:1.05rem;
+    opacity:0;visibility:hidden;transform:translateY(12px);transition:.3s;
+  }
+  .to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+  .to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+    .hero-visual{max-width:520px;margin:0 auto}
+    .works-grid{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .insight-grid{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr 1fr}
+    .cta-inner{grid-template-columns:1fr}
+    .about-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    .menu-toggle{display:flex}
+    .nav{
+      position:absolute;left:0;right:0;top:100%;
+      flex-direction:column;align-items:stretch;gap:.2rem;
+      background:#fff;border-bottom:1px solid var(--line);
+      padding:.7rem 5%;box-shadow:var(--shadow);
+      display:none;
+    }
+    .nav.open{display:flex}
+    .nav a{padding:.7rem .6rem;border-radius:10px}
+    .header-cta{display:none}
+    section{padding:2.9rem 0}
+    .hero{padding:2.8rem 0 2.6rem}
+    .hero-stats{gap:1.2rem}
+    .works-grid{grid-template-columns:1fr}
+    .article-item img{width:92px;height:76px}
+    .footer-grid{grid-template-columns:1fr}
+    .chip-1{left:-6px}
+    .chip-2{right:-4px}
+    .copy-field span{font-size:.76rem}
+  }
+  @media (max-width:480px){
+    .steps{grid-template-columns:1fr}
+    .hero-actions .btn{width:100%}
+    .filter-bar{gap:.4rem}
+    .chip{padding:.36rem .8rem;font-size:.8rem}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="色釉釉网站进入首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span>色釉釉<small>SE YAO ART</small></span>
+    </a>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">平台简介</a>
+      <a href="#works">釉色作品</a>
+      <a href="#guide">进入指引</a>
+      <a href="#insight">灵感观察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+    <a href="#join" class="header-cta">立即进入</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag"><i aria-hidden="true"></i>釉色艺术 · 在线平台 · 持续更新</span>
+        <h1 id="heroTitle">色釉釉网站进入，<br><em>打开一整个釉色世界</em></h1>
+        <p class="lead">色釉釉网站进入通道现已全面开启。这里聚合陶瓷釉色作品、配方灵感、工艺解析与创作者社区，让你从一次访问开始，读懂釉面在光下流动的每一层颜色。</p>
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-primary">浏览精选作品</a>
+          <a href="#guide" class="btn btn-ghost">查看进入指引</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1280+</strong><span>在线釉色作品</span></div>
+          <div><strong>36</strong><span>釉系分类</span></div>
+          <div><strong>96%</strong><span>访问者好评</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=900&q=70" alt="色釉釉网站进入页面首屏展示的陶瓷器皿釉面光泽特写" width="900" height="740" loading="eager">
+        </div>
+        <div class="hero-chip chip-1"><span class="dot" aria-hidden="true"></span>今日新增釉色样本 24 组</div>
+        <div class="hero-chip chip-2"><span class="dot" aria-hidden="true"></span>创作者在线 318 人</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" class="about" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Platform</span>
+        <h2 id="introTitle">色釉釉网站进入之后，你会看到什么</h2>
+        <p>色釉釉网站进入的不只是一个作品页，而是一套围绕釉色展开的完整内容体系。平台以釉面颜色为线索，把作品、工艺、材料与创作者连接起来，让每一次访问都有清晰的路径。</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>釉色样本库</h3>
+          <p>收录天青、月白、霁蓝、郎窑红、茶叶末等经典釉系，每组样本标注烧成温度与光泽倾向，方便对照查找。</p>
+        </article>
+        <article class="about-card">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>创作者笔记</h3>
+          <p>釉色釉网站进入后可按作者浏览手记，记录施釉厚薄、窑位变化与成品差异，把经验沉淀为可检索的文本。</p>
+        </article>
+        <article class="about-card">
+          <div class="ico" aria-hidden="true">◇</div>
+          <h3>作品展示厅</h3>
+          <p>以高清图像呈现器物在自然光与室内光下的不同面貌，色釉釉网站进入者可直接收藏、点赞并生成分享链接。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Gallery</span>
+        <h2 id="worksTitle">精选釉色作品展示</h2>
+        <p>以下作品均来自色釉釉网站进入后的公开展厅，可按釉系筛选查看。点击收藏或点赞，状态会即时保存在当前页面。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按釉系筛选作品">
+        <span class="label">釉系筛选：</span>
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="青釉">青釉</button>
+        <button class="chip" data-filter="红釉">红釉</button>
+        <button class="chip" data-filter="结晶">结晶釉</button>
+        <button class="chip" data-filter="窑变">窑变釉</button>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work-card" data-cat="青釉">
+          <div class="work-thumb">
+            <span class="work-badge">青釉</span>
+            <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=700&q=65" alt="青釉茶盏作品展示，釉面呈现雨后天空般的淡青色泽" width="700" height="480" loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>雨后青 · 手作茶盏</h3>
+            <p>以还原气氛烧成，釉层薄处透出胎骨暖意，厚处聚成柔和青影，是色釉釉网站进入后访问量较高的入门釉色样本。</p>
+            <div class="work-meta">
+              <span>作者：林砚山</span>
+              <div class="work-actions">
+                <button class="icon-btn like-btn" data-num="128" aria-pressed="false">♡ <span>128</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="红釉">
+          <div class="work-thumb">
+            <span class="work-badge">红釉</span>
+            <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=700&q=65" alt="铜红釉花瓶作品展示，釉面呈现深浅交叠的郎窑红色调" width="700" height="480" loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>祭红小口瓶</h3>
+            <p>铜红发色对窑温极为敏感，瓶身口沿留白一线，形成灯草边效果。色釉釉网站进入作品页可查看三次试烧对比记录。</p>
+            <div class="work-meta">
+              <span>作者：周凝</span>
+              <div class="work-actions">
+                <button class="icon-btn like-btn" data-num="96" aria-pressed="false">♡ <span>96</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="结晶">
+          <div class="work-thumb">
+            <span class="work-badge">结晶釉</span>
+            <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=700&q=65" alt="结晶釉盘作品展示，釉面析出细密晶体如霜花分布" width="700" height="480" loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>霜花结晶盘</h3>
+            <p>降温阶段控制保温时长，使釉中晶体缓慢析出，形成不规则的霜花纹理。色釉釉网站进入后可按温度曲线检索同类作品。</p>
+            <div class="work-meta">
+              <span>作者：沈知白</span>
+              <div class="work-actions">
+                <button class="icon-btn like-btn" data-num="214" aria-pressed="false">♡ <span>214</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="窑变">
+          <div class="work-thumb">
+            <span class="work-badge">窑变釉</span>
+            <img src="https://images.unsplash.com/photo-1610701596061-2ecf227e85b2?auto=format&fit=crop&w=700&q=65" alt="窑变釉陶罐作品展示，紫蓝与赭红色流纹自然交叠" width="700" height="480" loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>流霞窑变罐</h3>
+            <p>同一窑位因气流差异产生截然不同的流纹，罐体一侧偏紫，一侧偏赭。色釉釉网站进入可查看同窑批次的开窑实拍。</p>
+            <div class="work-meta">
+              <span>作者：许长风</span>
+              <div class="work-actions">
+                <button class="icon-btn like-btn" data-num="173" aria-pressed="false">♡ <span>173</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="青釉">
+          <div class="work-thumb">
+            <span class="work-badge">青釉</span>
+            <img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=700&q=65" alt="粉青釉盖碗作品展示，釉面温润细腻泛出柔和乳光" width="700" height="480" loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>粉青盖碗</h3>
+            <p>釉果与石灰石比例微调后，青中带粉，光下泛出乳浊感。色釉釉网站进入页面提供配方比例区间与施釉厚度标注。</p>
+            <div class="work-meta">
+              <span>作者：顾南枝</span>
+              <div class="work-actions">
+                <button class="icon-btn like-btn" data-num="88" aria-pressed="false">♡ <span>88</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="红釉">
+          <div class="work-thumb">
+            <span class="work-badge">红釉</span>
+            <img src="https://images.unsplash.com/photo-1493106819501-66d381c466f1?auto=format&fit=crop&w=700&q=65" alt="豇豆红水盂作品展示，红色釉面上分布着淡绿苔点" width="700" height="480" loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>豇豆红水盂</h3>
+            <p>铜红在氧化与还原交替中形成苔点与红晕并存的观感，是色釉釉网站进入后讨论度很高的发色难点之一。</p>
+            <div class="work-meta">
+              <span>作者：白露</span>
+              <div class="work-actions">
+                <button class="icon-btn like-btn" data-num="142" aria-pressed="false">♡ <span>142</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="works-empty" id="worksEmpty">该釉系下暂无作品，试试切换其他分类。</div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How To Enter</span>
+        <h2 id="guideTitle">色釉釉网站进入四步指引</h2>
+        <p>无论你是首次访问还是再次回访，按以下步骤即可快速完成色釉釉网站进入，并找到与自己研究方向匹配的内容。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>打开入口</h3>
+          <p>通过首页导航或底部链接进入主站，色釉釉网站进入后默认展示最新釉色动态与推荐作品。</p>
+        </article>
+        <article class="step">
+          <h3>选择釉系</h3>
+          <p>在筛选栏中按青釉、红釉、结晶釉或窑变釉分类浏览，缩小范围后更易找到参考样本。</p>
+        </article>
+        <article class="step">
+          <h3>查看详情</h3>
+          <p>进入作品页可查看烧成温度、施釉方式与光泽描述，并收藏到个人清单便于后续对比。</p>
+        </article>
+        <article class="step">
+          <h3>参与交流</h3>
+          <p>注册后可发布手记、点赞他人作品，色釉釉网站进入的创作者还会收到釉色更新提醒。</p>
+        </article>
+      </div>
+      <div class="guide-note">
+        <strong>小提示</strong>
+        <p>色釉釉网站进入后建议先浏览「釉色样本库」，建立对基础釉系的整体印象，再进入作品页查看具体烧成参数，理解会更连贯。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Insight</span>
+        <h2 id="insightTitle">釉色观察与近期动态</h2>
+        <p>色釉釉网站进入的内容团队持续整理釉色相关观察，从发色规律到展陈方式，帮助访问者建立更立体的理解。</p>
+      </div>
+      <div class="insight-grid">
+        <div class="article-list">
+          <article class="article-item">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=400&q=60" alt="展陈灯光下的釉色器物，用于说明光线对釉面的影响" width="400" height="320" loading="lazy">
+            <div>
+              <h3>光线如何改变你对釉色的判断</h3>
+              <p>同一件青釉器物，在自然散射光与暖色射灯下会呈现完全不同的色相倾向。色釉釉网站进入的作品页因此保留了两组光源实拍。</p>
+              <time datetime="2026-11-28">2026-11-28</time>
+            </div>
+          </article>
+          <article class="article-item">
+            <img src="https://images.unsplash.com/photo-1565193298357-c5b46b0d0d4e?auto=format&fit=crop&w=400&q=60" alt="窑炉内部烧成场景，用于说明窑位对釉面发色的影响" width="400" height="320" loading="lazy">
+            <div>
+              <h3>窑位差异带来的意外之美</h3>
+              <p>同一配方在不同窑位会产生明显色差，靠近火口处偏亮，远端则更沉。色釉釉网站进入的样本库已标注常见窑位参考。</p>
+              <time datetime="2026-11-21">2026-11-21</time>
+            </div>
+          </article>
+          <article class="article-item">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=400&q=60" alt="釉色配色样本排列展示，用于说明色釉组合方式" width="400" height="320" loading="lazy">
+            <div>
+              <h3>三组适合新手的釉色搭配</h3>
+              <p>从低饱和青灰到暖调赭红，合理搭配能让单件器物呈现层次。色釉釉网站进入的灵感页提供可保存的配色卡。</p>
+              <time datetime="2026-11-15">2026-11-15</time>
+            </div>
+          </article>
+        </div>
+        <aside class="side-card" aria-label="本周热门釉色">
+          <h3>本周热门釉色</h3>
+          <p>根据色釉釉网站进入后的浏览与收藏数据整理，以下釉色在本周关注度较高。</p>
+          <div class="palette" aria-hidden="true">
+            <div class="swatch" data-name="天青" style="background:#8fb8b6"></div>
+            <div class="swatch" data-name="霁蓝" style="background:#2f5b8f"></div>
+            <div class="swatch" data-name="郎窑红" style="background:#a83a2e"></div>
+            <div class="swatch" data-name="茶叶末" style="background:#8d8248"></div>
+            <div class="swatch" data-name="月白" style="background:#cfdcdc"></div>
+          </div>
+          <ul class="mini-list">
+            <li><span>天青釉</span><span>收藏 +412</span></li>
+            <li><span>郎窑红</span><span>收藏 +356</span></li>
+            <li><span>结晶釉</span><span>收藏 +298</span></li>
+            <li><span>茶叶末</span><span>收藏 +244</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">色釉釉网站进入常见问题</h2>
+        <p>汇总访问者最常提出的疑问，点击问题即可展开查看回答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">色釉釉网站进入需要注册账号吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>浏览作品与釉色样本无需注册。若希望收藏作品、发布手记或接收釉色更新提醒，则需要完成账号注册，注册流程约一分钟。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到某一类釉色？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>色釉釉网站进入作品区后，可使用页面顶部的釉系筛选按钮，按青釉、红釉、结晶釉或窑变釉分类查看，筛选会即时生效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品页的烧成参数可以直接照搬吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>参数可作为参考，但窑炉结构、装窑密度与气候条件都会影响结果。建议先小批量试烧，再逐步调整施釉厚度与升温曲线。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏的作品会丢失吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>登录状态下收藏会与账号绑定。未登录时点击收藏仅在本页面内保留状态，刷新后需重新操作，因此建议登录后再收藏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端访问体验是否完整？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>色釉釉网站进入的移动端与桌面端内容一致，导航会自动折叠为菜单按钮，筛选、收藏与分享等操作均可在手机上完成。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / JOIN -->
+  <section id="join" class="cta" aria-labelledby="joinTitle">
+    <div class="wrap cta-inner">
+      <div>
+        <h2 id="joinTitle">现在就开始色釉釉网站进入</h2>
+        <p>把釉色当成一门可以持续记录的语言。色釉釉网站进入后，你可以建立自己的釉色样本清单，关注创作者动态，并在每次开窑后补充新的观察。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="shareBtn">分享给同好</button>
+          <button class="btn btn-ghost" id="reportBtn">报告访问问题</button>
+        </div>
+      </div>
+      <div class="copy-box">
+        <p>复制链接，快速进入</p>
+        <div class="copy-field">
+          <span id="copyText">https://seyaoyou.example.com/enter</span>
+          <button id="copyBtn">复制</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <span class="logo-mark" aria-hidden="true"></span>
+          <span>色釉釉<small>SE YAO ART</small></span>
+        </div>
+        <p>色釉釉网站进入的釉色艺术平台，记录颜色在火与土之间的变化，连接创作、工艺与观看。</p>
+        <div class="social">
+          <button aria-label="关注釉色动态">微</button>
+          <button aria-label="订阅釉色周报">博</button>
+          <button aria-label="加入创作者社群">群</button>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#intro">平台简介</a></li>
+          <li><a href="#works">釉色作品</a></li>
+          <li><a href="#guide">进入指引</a></li>
+          <li><a href="#insight">灵感观察</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>釉色分类</h4>
+        <ul>
+          <li><a href="#works">青釉样本</a></li>
+          <li><a href="#works">红釉样本</a></li>
+          <li><a href="#works">结晶釉样本</a></li>
+          <li><a href="#works">窑变釉样本</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>访问支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">问题报告</a></li>
+          <li><a href="#join">链接复制</a></li>
+          <li><a href="#join">分享入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 色釉釉网站进入 · 釉色艺术内容平台</span>
+      <span>本站内容用于釉色艺术交流与展示</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">报告访问问题</h3>
+    <p>请简要描述你在色釉釉网站进入过程中遇到的问题，我们会尽快核查。</p>
+    <input type="text" id="reportInput" placeholder="例如：作品图片加载缓慢" aria-label="问题描述">
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel" style="padding:.6rem 1.1rem">取消</button>
+      <button class="btn btn-primary" id="modalSubmit" style="padding:.6rem 1.1rem">提交</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.classList.toggle('active', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.classList.remove('active');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Works filter */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.work-card');
+  var empty = document.getElementById('worksEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      empty.style.display = shown === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* Like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-num'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        n += 1;
+        btn.innerHTML = '♥ <span>' + n + '</span>';
+        btn.setAttribute('aria-pressed','true');
+        showToast('已点赞这件釉色作品');
+      } else {
+        n -= 1;
+        btn.innerHTML = '♡ <span>' + n + '</span>';
+        btn.setAttribute('aria-pressed','false');
+        showToast('已取消点赞');
+      }
+      btn.setAttribute('data-num', n);
+    });
+  });
+
+  /* Save */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      if(saved){
+        btn.innerHTML = '★ 已收藏';
+        btn.setAttribute('aria-pressed','true');
+        showToast('已收藏到个人清单');
+      } else {
+        btn.innerHTML = '☆ 收藏';
+        btn.setAttribute('aria-pressed','false');
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Copy link */
+  var copyBtn = document.getElementById('copyBtn');
+  var copyText = document.getElementById('copyText');
+  copyBtn.addEventListener('click', function(){
+    var text = copyText.textContent.trim();
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('链接已复制，可分享给同好');
+      }).catch(function(){
+        fallbackCopy(text);
+      });
+    } else {
+      fallbackCopy(text);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('链接已复制，可分享给同好'); }
+    catch(e){ showToast('复制失败，请手动选择链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title:'色釉釉网站进入', text:'釉色艺术设计平台，一起看看', url:location.href })
+        .then(function(){ showToast('分享已发出'); })
+        .catch(function(){ showToast('分享已取消'); });
+    } else {
+      showToast('可复制页面链接后分享给同好');
+    }
+  });
+
+  /* Report modal */
+  var mask = document.getElementById('modalMask');
+  var reportBtn = document.getElementById('reportBtn');
+  var modalClose = document.getElementById('modalClose');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalSubmit = document.getElementById('modalSubmit');
+  var reportInput = document.getElementById('reportInput');
+  function openModal(){
+    mask.classList.add('show');
+    reportInput.value = '';
+    setTimeout(function(){ reportInput.focus(); }, 60);
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  reportBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modalCancel.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mask.classList.contains('show')) closeModal(); });
+  modalSubmit.addEventListener('click', function(){
+    if(reportInput.value.trim() === ''){
+      showToast('请先填写问题描述');
+      reportInput.focus();
+      return;
+    }
+    closeModal();
+    showToast('已收到你的反馈，感谢协助');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"色釉釉网站进入",
+  "alternateName":"色釉釉釉色艺术平台",
+  "url":"https://seyaoyou.example.com/",
+  "description":"色釉釉网站进入指南与釉色艺术设计平台，汇集陶瓷釉色灵感、作品展示、工艺解析与创作者社区。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"色釉釉釉色艺术平台",
+    "logo":{
+      "@type":"ImageObject",
+      "url":"https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=200&q=60"
+    }
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://seyaoyou.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
